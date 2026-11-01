@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aamershahzad2" alt="aamershahzad2" /></a> </p>
 
-- 🌱 I’m currently learning **AngularJS**
+- 🌱 I’m currently learning **Docker**
 
 - 📫 How to reach me **aamerkhalid1987@gmail.com**
 
