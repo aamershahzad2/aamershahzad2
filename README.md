@@ -29,7 +29,7 @@ An Arabic, right-to-left learning platform for students and teachers. It covers 
 - **Architecture:** MVVM with 45 view models and 48 XAML views, dependency injection and CommunityToolkit.Mvvm
 - **Payments:** card checkout with native Apple Pay and Google Pay
 - **Exams:** exam builder, maths formula rendering, result review and printing
-- **Quality:** more than 750 automated tests with xUnit, Moq and FluentAssertions
+- **Quality:** 1,130 automated tests with xUnit, Moq and FluentAssertions
 - **Monitoring:** Firebase Crashlytics and structured logging with Serilog
 
 ## Tech stack
