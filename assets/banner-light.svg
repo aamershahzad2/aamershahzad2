@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Aamer Shahzad, Senior .NET Engineer, Tuttlingen, Germany">
+<rect x="1" y="1" width="1198" height="318" rx="16" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<g font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+<text x="56" y="140" font-size="66" font-weight="700" fill="#1f2328">Aamer Shahzad</text>
+<text x="58" y="192" font-size="32" font-weight="600" fill="#512bd4">Senior .NET Engineer</text>
+<text x="58" y="236" font-size="24" fill="#59636e">Tuttlingen, Germany</text></g>
+<rect x="656" y="36" width="500" height="248" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="21" fill="#1f2328"><text x="688" y="73" xml:space="preserve"><tspan fill="#cf222e">var</tspan> aamer = <tspan fill="#cf222e">new</tspan> <tspan fill="#8250df">Engineer</tspan></text><text x="688" y="104" xml:space="preserve">{</text><text x="688" y="135" xml:space="preserve">  Focus = <tspan fill="#0a3069">"Backend &amp; full-stack"</tspan>,</text><text x="688" y="166" xml:space="preserve">  Stack = [<tspan fill="#0a3069">"C#"</tspan>, <tspan fill="#0a3069">".NET"</tspan>, <tspan fill="#0a3069">"Azure"</tspan>],</text><text x="688" y="197" xml:space="preserve">  Mobile = <tspan fill="#0a3069">".NET MAUI"</tspan>,</text><text x="688" y="228" xml:space="preserve">  Years = <tspan fill="#0a3069">15</tspan></text><text x="688" y="259" xml:space="preserve">};</text></g></svg>
