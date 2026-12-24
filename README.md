@@ -32,12 +32,23 @@ An Arabic, right-to-left learning platform for students and teachers. It covers 
 - **Quality:** 1,130 automated tests with xUnit, Moq and FluentAssertions
 - **Monitoring:** Firebase Crashlytics and structured logging with Serilog
 
+### Document Records for Windows
+*.NET 10, WPF, C#. Personal project, with public [source code](https://github.com/aamershahzad2/document-records) and a [free download](https://github.com/aamershahzad2/document-records/releases/latest).*
+
+A desktop app that keeps passports, ID cards, residence permits and other documents in one place and warns before they expire.
+
+- **Reminders:** expiry dashboard, startup reminder and optional WhatsApp alerts
+- **Scanning:** reads details from photos and PDFs with the text recognition built into Windows, on the PC itself
+- **Architecture:** MVVM with CommunityToolkit.Mvvm, and EF Core with SQLite
+- **Delivery:** xUnit tests, with GitHub Actions building the installer and testing it on Windows
+
 ## Tech stack
 
 | Area | Technologies |
 | :--- | :--- |
 | **Backend** | C#, ASP.NET Core, REST APIs, Minimal APIs, EF Core, JWT, Clean Architecture |
 | **Mobile** | .NET MAUI, Xamarin, native iOS, Android |
+| **Desktop** | WPF |
 | **Data** | SQL Server, PostgreSQL, MySQL |
 | **Cloud and DevOps** | Azure, Azure DevOps, GitHub Actions, Docker, OpenTelemetry |
 | **AI engineering** | Azure OpenAI, Microsoft.Extensions.AI, Semantic Kernel, RAG, MCP |
