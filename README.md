@@ -59,7 +59,7 @@ A desktop app that keeps passports, ID cards, residence permits and other docume
 
 **Education:** BSc Computer Science, Virtual University of Pakistan
 
-**Languages:** English (professional), German (conversational, improving), Urdu and Punjabi (native)
+**Languages:** English (professional), German (A2, working towards B1), Urdu and Punjabi (native)
 
 ## Also on GitHub
 
